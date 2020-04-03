@@ -31,11 +31,13 @@
 #include "register_types.h"
 
 #include "character_net_controller.h"
+#include "scene_rewinder.h"
 
 void register_character_net_controller_types() {
 
 	ClassDB::register_class<PlayerInputsReference>();
 	ClassDB::register_class<CharacterNetController>();
+	ClassDB::register_class<SceneRewinder>();
 }
 
 void unregister_character_net_controller_types() {
